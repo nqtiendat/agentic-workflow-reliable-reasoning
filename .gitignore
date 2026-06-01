@@ -1,0 +1,56 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment and local configuration
+.env
+.env.*
+*.local
+
+# Build / packaging artifacts
+build/
+dist/
+site/
+*.spec
+
+# Logs and runtime files
+*.log
+logs/
+
+# Dataset, benchmark, and generated outputs
+benchmark_results_ollama.csv
+rag_benchmark_analysis.png
+
+# ChromaDB / vector store artifacts
+chroma/
+chromadb/
+*.chroma/
+*.sqlite3
+*.db
+
+# OS-specific clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
